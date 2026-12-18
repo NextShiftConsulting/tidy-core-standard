@@ -35,7 +35,7 @@ matches the engine crate; groups are glossary §6 words
 
 | Kind | Name | Source of word | Ruling |
 |---|---|---|---|
-| Crate | `tidy-cli` | `tidy` + `cli` | Pass. The binary is `tidy`; the crate name avoids collision and follows `tidy-<noun>`. |
+| Crate | `tidy` | `tidy` | Pass — renamed from `tidy-cli`: the distro installs by package name, and package `tidy` produces binary `tidy` with no extra mapping. |
 | Binary | `tidy` | estate umbrella | **Open — sent to maintainer.** Not `tidy-<verb>-<object>` by design: it is the dispatcher/front door (the `git` of the estate), not a recipe. It discovers `tidy-*` binaries on PATH and forwards argv + exit codes. If the shape must conform: `tidy-list-recipes` (list mode) plus `tidy-run`-style dispatch — but that loses the single-entry-point property. |
 
 Error namespace `tidy/{unknown_recipe}`; probe-side codes pass through unchanged.

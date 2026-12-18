@@ -329,6 +329,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "tidy"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
+]
+
+[[package]]
 name = "tidy-check-core"
 version = "0.1.0"
 dependencies = [
@@ -352,13 +359,6 @@ dependencies = [
  "clap",
  "serde_json",
  "tidy-core",
-]
-
-[[package]]
-name = "tidy-cli"
-version = "0.1.0"
-dependencies = [
- "serde_json",
 ]
 
 [[package]]
