@@ -1,0 +1,15 @@
+[package]
+name = "tidy-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+repository.workspace = true
+description = "Engine crate for the tidy-core-standard cookbook: pure local file/text utilities — no network, no credentials, no subprocess."
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
