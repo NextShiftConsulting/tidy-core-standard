@@ -1,5 +1,5 @@
 [package]
-name = "tidy-cli"
+name = "tidy"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
@@ -7,9 +7,9 @@ publish.workspace = true
 repository.workspace = true
 description = "The tidy umbrella binary: lists installed recipes and dispatches `tidy <cmd>` to `tidy-<cmd>` binaries on PATH."
 
-[[bin]]
-name = "tidy"
-path = "src/main.rs"
+
+[package.metadata.dist]
+dist = true
 
 [dependencies]
 serde_json.workspace = true

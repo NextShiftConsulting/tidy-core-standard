@@ -7,6 +7,9 @@ publish.workspace = true
 repository.workspace = true
 description = "Engine crate for the tidy-core-standard cookbook: pure local file/text utilities — no network, no credentials, no subprocess."
 
+[package.metadata.dist]
+dist = true
+
 [dependencies]
 serde.workspace = true
 serde_json.workspace = true
